@@ -1,0 +1,42 @@
+@use '@/styles/global.scss' as global;
+
+.main-header {
+  padding: global.$spacing-md 0;
+  border-bottom: 1px solid global.$border-color;
+  margin-bottom: global.$spacing-lg;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: global.$primary-color;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: global.$spacing-md;
+
+    li a {
+      color: global.$text-color;
+      text-decoration: none;
+      font-weight: 500;
+      padding: global.$spacing-sm;
+      border-radius: 4px;
+      transition: all 0.2s ease;
+      
+      &:hover {
+        color: global.$primary-color;
+        background-color: rgba(global.$primary-color, 0.1);
+      }
+    }
+  }
+} 

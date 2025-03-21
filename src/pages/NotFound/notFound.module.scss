@@ -1,0 +1,19 @@
+.notFoundContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+}
+
+.notFoundTitle {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.notFoundDescription {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
